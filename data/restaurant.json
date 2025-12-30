@@ -1,0 +1,335 @@
+{
+  "restaurant": {
+    "name": "Bella Vista Restaurant",
+    "description": "An authentic Italian restaurant serving traditional dishes with a modern twist",
+    "location": {
+      "address": "123 Main Street, Downtown",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001",
+      "phone": "(555) 123-4567",
+      "email": "info@bellavista.com"
+    },
+    "hours": {
+      "monday": "11:00 AM - 10:00 PM",
+      "tuesday": "11:00 AM - 10:00 PM",
+      "wednesday": "11:00 AM - 10:00 PM",
+      "thursday": "11:00 AM - 10:00 PM",
+      "friday": "11:00 AM - 11:00 PM",
+      "saturday": "10:00 AM - 11:00 PM",
+      "sunday": "10:00 AM - 9:00 PM"
+    },
+    "cuisine": "Italian",
+    "priceRange": "$$-$$$",
+    "rating": 4.7,
+    "totalReviews": 1247,
+    "features": [
+      "Outdoor seating",
+      "Wine bar",
+      "Private dining",
+      "Takeout available",
+      "Delivery available",
+      "Wheelchair accessible",
+      "Free WiFi",
+      "Live music on weekends"
+    ],
+    "menu": {
+      "appetizers": [
+        {
+          "id": 1,
+          "name": "Bruschetta Classica",
+          "description": "Toasted bread topped with fresh tomatoes, basil, garlic, and olive oil",
+          "price": 12.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 2,
+          "name": "Antipasto Platter",
+          "description": "Selection of cured meats, cheeses, olives, and marinated vegetables",
+          "price": 18.99,
+          "vegetarian": false,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 3,
+          "name": "Calamari Fritti",
+          "description": "Crispy fried squid rings served with marinara sauce",
+          "price": 15.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 4,
+          "name": "Arancini",
+          "description": "Sicilian rice balls stuffed with mozzarella and peas, served with spicy arrabbiata sauce",
+          "price": 13.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": true
+        }
+      ],
+      "pasta": [
+        {
+          "id": 5,
+          "name": "Spaghetti Carbonara",
+          "description": "Classic Roman pasta with eggs, pancetta, pecorino cheese, and black pepper",
+          "price": 19.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 6,
+          "name": "Fettuccine Alfredo",
+          "description": "Fresh fettuccine in creamy parmesan sauce",
+          "price": 17.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 7,
+          "name": "Penne Arrabbiata",
+          "description": "Penne pasta in spicy tomato sauce with garlic and red peppers",
+          "price": 16.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": true
+        },
+        {
+          "id": 8,
+          "name": "Linguine alle Vongole",
+          "description": "Linguine with fresh clams in white wine and garlic sauce",
+          "price": 24.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 9,
+          "name": "Lasagna della Casa",
+          "description": "Homemade lasagna with meat sauce, ricotta, and mozzarella",
+          "price": 21.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        }
+      ],
+      "pizza": [
+        {
+          "id": 10,
+          "name": "Margherita",
+          "description": "Classic pizza with tomato sauce, fresh mozzarella, and basil",
+          "price": 16.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 11,
+          "name": "Pepperoni",
+          "description": "Traditional pizza with pepperoni and mozzarella cheese",
+          "price": 18.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 12,
+          "name": "Quattro Stagioni",
+          "description": "Four seasons pizza with mushrooms, artichokes, ham, and olives",
+          "price": 22.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 13,
+          "name": "Diavola",
+          "description": "Spicy pizza with spicy salami, hot peppers, and mozzarella",
+          "price": 20.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": true
+        }
+      ],
+      "mains": [
+        {
+          "id": 14,
+          "name": "Osso Buco",
+          "description": "Braised veal shanks with vegetables and saffron risotto",
+          "price": 32.99,
+          "vegetarian": false,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 15,
+          "name": "Chicken Parmigiana",
+          "description": "Breaded chicken breast with marinara sauce and melted mozzarella",
+          "price": 26.99,
+          "vegetarian": false,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 16,
+          "name": "Branzino al Sale",
+          "description": "Mediterranean sea bass baked in sea salt with herbs",
+          "price": 29.99,
+          "vegetarian": false,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 17,
+          "name": "Eggplant Parmigiana",
+          "description": "Layers of eggplant with marinara sauce and mozzarella cheese",
+          "price": 22.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        }
+      ],
+      "desserts": [
+        {
+          "id": 18,
+          "name": "Tiramisu",
+          "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone",
+          "price": 8.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 19,
+          "name": "Panna Cotta",
+          "description": "Silky vanilla custard with berry compote",
+          "price": 7.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 20,
+          "name": "Cannoli Siciliani",
+          "description": "Crispy pastry shells filled with sweet ricotta and chocolate chips",
+          "price": 9.99,
+          "vegetarian": true,
+          "glutenFree": false,
+          "spicy": false
+        },
+        {
+          "id": 21,
+          "name": "Gelato",
+          "description": "Homemade Italian ice cream - ask for today's flavors",
+          "price": 6.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        }
+      ],
+      "beverages": [
+        {
+          "id": 22,
+          "name": "Espresso",
+          "description": "Traditional Italian coffee",
+          "price": 3.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 23,
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk and foam",
+          "price": 4.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 24,
+          "name": "House Wine",
+          "description": "Red or white wine by the glass",
+          "price": 8.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        },
+        {
+          "id": 25,
+          "name": "San Pellegrino",
+          "description": "Sparkling mineral water",
+          "price": 3.99,
+          "vegetarian": true,
+          "glutenFree": true,
+          "spicy": false
+        }
+      ]
+    },
+    "specialOffers": [
+      {
+        "name": "Happy Hour",
+        "description": "50% off appetizers and $5 house wine",
+        "days": ["Monday", "Tuesday", "Wednesday"],
+        "time": "4:00 PM - 6:00 PM"
+      },
+      {
+        "name": "Sunday Brunch",
+        "description": "Special brunch menu with bottomless mimosas",
+        "days": ["Sunday"],
+        "time": "10:00 AM - 3:00 PM"
+      },
+      {
+        "name": "Date Night Special",
+        "description": "3-course meal for two with wine pairing",
+        "days": ["Friday", "Saturday"],
+        "time": "6:00 PM - 9:00 PM",
+        "price": 89.99
+      }
+    ],
+    "events": [
+      {
+        "name": "Wine Tasting",
+        "description": "Monthly wine tasting featuring Italian wines",
+        "frequency": "First Friday of every month",
+        "time": "7:00 PM - 9:00 PM",
+        "price": 35.00
+      },
+      {
+        "name": "Cooking Classes",
+        "description": "Learn to make authentic Italian dishes",
+        "frequency": "Every Saturday",
+        "time": "2:00 PM - 4:00 PM",
+        "price": 75.00
+      },
+      {
+        "name": "Live Jazz",
+        "description": "Live jazz music every weekend",
+        "frequency": "Friday and Saturday nights",
+        "time": "8:00 PM - 11:00 PM"
+      }
+    ],
+    "reservations": {
+      "phone": "(555) 123-4567",
+      "email": "reservations@bellavista.com",
+      "onlineBooking": "https://bellavista.com/reservations",
+      "policy": "Reservations recommended for parties of 4 or more. 24-hour cancellation policy."
+    },
+    "staff": {
+      "headChef": "Marco Rossi",
+      "manager": "Sofia Martinez",
+      "sommelier": "Giuseppe Bianchi"
+    },
+    "awards": [
+      "Best Italian Restaurant 2023 - City Magazine",
+      "Wine Spectator Award of Excellence 2022",
+      "OpenTable Diners' Choice 2023"
+    ]
+  }
+}
